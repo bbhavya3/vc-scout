@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  /* Premium Slate/Indigo Theme */
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --border: #e2e8f0;
+}
+
+/* Force light mode for a consistent VC tool look (optional, but recommended for take-homes) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f8fafc;
+    --card: #1e293b;
+    --border: #334155;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth transitions for hover effects */
+* {
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+/* Table styling to match the reference images */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
